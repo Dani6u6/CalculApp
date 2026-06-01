@@ -3,21 +3,21 @@
     <style name="Base.Theme.CalculApp" parent="Theme.Material3.DayNight.NoActionBar">
         <!-- Primary brand color. -->
         <item name="colorPrimary">@color/primary_red</item>
-        <item name="onPrimary">@color/on_primary_red</item>
+        <item name="colorOnPrimary">@color/on_primary_red</item>
         <item name="colorPrimaryContainer">@color/primary_container_red</item>
-        <item name="onPrimaryContainer">@color/on_primary_container_red</item>
+        <item name="colorOnPrimaryContainer">@color/on_primary_container_red</item>
 
         <!-- Secondary brand color. -->
         <item name="colorSecondary">@color/secondary_warm</item>
-        <item name="onSecondary">@color/on_secondary_warm</item>
+        <item name="colorOnSecondary">@color/on_secondary_warm</item>
         <item name="colorSecondaryContainer">@color/secondary_container_warm</item>
-        <item name="onSecondaryContainer">@color/on_secondary_container_warm</item>
+        <item name="colorOnSecondaryContainer">@color/on_secondary_container_warm</item>
 
         <!-- Tertiary brand color. -->
         <item name="colorTertiary">@color/tertiary_warm</item>
-        <item name="onTertiary">@color/on_tertiary_warm</item>
+        <item name="colorOnTertiary">@color/on_tertiary_warm</item>
         <item name="colorTertiaryContainer">@color/tertiary_container_warm</item>
-        <item name="onTertiaryContainer">@color/on_tertiary_container_warm</item>
+        <item name="colorOnTertiaryContainer">@color/on_tertiary_container_warm</item>
     </style>
 
     <style name="Theme.CalculApp" parent="Base.Theme.CalculApp" />
