@@ -77,14 +77,14 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:orientation="vertical"
-                    android:padding="16dp">
+                    android:padding="12dp">
 
                     <com.google.android.material.textfield.TextInputLayout
                         android:id="@+id/tilNumber1"
                         style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:layout_marginBottom="8dp"
+                        android:layout_marginBottom="4dp"
                         android:hint="@string/label_num1"
                         app:boxCornerRadiusBottomEnd="12dp"
                         app:boxCornerRadiusBottomStart="12dp"
@@ -97,7 +97,7 @@
                             android:id="@+id/etNumber1"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:paddingVertical="12dp"
+                            android:paddingVertical="8dp"
                             android:inputType="numberSigned|numberDecimal" />
 
                     </com.google.android.material.textfield.TextInputLayout>
@@ -107,7 +107,7 @@
                         style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:layout_marginBottom="16dp"
+                        android:layout_marginBottom="12dp"
                         android:hint="@string/label_num2"
                         app:boxCornerRadiusBottomEnd="12dp"
                         app:boxCornerRadiusBottomStart="12dp"
@@ -120,7 +120,7 @@
                             android:id="@+id/etNumber2"
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
-                            android:paddingVertical="12dp"
+                            android:paddingVertical="8dp"
                             android:inputType="numberSigned|numberDecimal" />
 
                     </com.google.android.material.textfield.TextInputLayout>
@@ -133,12 +133,12 @@
                         <com.google.android.material.button.MaterialButton
                             android:id="@+id/btnCalculate"
                             android:layout_width="0dp"
-                            android:layout_height="56dp"
+                            android:layout_height="48dp"
                             android:layout_weight="2"
                             android:text="@string/btn_calculate"
                             android:textAppearance="@style/TextAppearance.Material3.TitleMedium"
                             android:textStyle="bold"
-                            app:cornerRadius="16dp" />
+                            app:cornerRadius="12dp" />
 
                         <Space
                             android:layout_width="12dp"
@@ -148,9 +148,9 @@
                             android:id="@+id/btnClear"
                             style="@style/Widget.Material3.Button.OutlinedButton"
                             android:layout_width="0dp"
-                            android:layout_height="56dp"
+                            android:layout_height="48dp"
                             android:layout_weight="1"
-                            app:cornerRadius="16dp"
+                            app:cornerRadius="12dp"
                             app:icon="@android:drawable/ic_menu_delete"
                             android:contentDescription="@string/btn_clear"
                             app:iconGravity="textStart"
