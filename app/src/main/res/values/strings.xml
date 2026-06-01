@@ -1,3 +1,18 @@
 <resources>
     <string name="app_name">CalculApp</string>
+    <string name="title_calculator">Calculadora Básica</string>
+    <string name="label_num1">Primer Número</string>
+    <string name="label_num2">Segundo Número</string>
+    <string name="btn_calculate">Calcular</string>
+    <string name="btn_clear">Limpiar</string>
+    <string name="hint_result">El resultado aparecerá aquí</string>
+    <string name="error_empty_fields">Por favor, ingresa ambos números</string>
+    <string name="error_invalid_input">Entrada no válida</string>
+    <string name="error_division_zero">Error: División por cero</string>
+    <string name="label_sum">Suma: %s</string>
+    <string name="label_sub">Resta: %s</string>
+    <string name="label_mult">Multiplicación: %s</string>
+    <string name="label_div">División: %s</string>
+    <string name="label_mod">Residuo: %s</string>
+    <string name="label_results">Resultados</string>
 </resources>

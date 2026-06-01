@@ -1,13 +1,13 @@
 package com.example.calculapp
 
 import android.os.Bundle
-import android.widget.Button
-import android.widget.EditText
 import android.widget.TextView
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import com.google.android.material.button.MaterialButton
+import com.google.android.material.textfield.TextInputEditText
 
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -20,10 +20,10 @@ class MainActivity : AppCompatActivity() {
             insets
         }
 
-        val etNumber1 = findViewById<EditText>(R.id.etNumber1)
-        val etNumber2 = findViewById<EditText>(R.id.etNumber2)
-        val btnCalculate = findViewById<Button>(R.id.btnCalculate)
-        val btnClear = findViewById<Button>(R.id.btnClear)
+        val etNumber1 = findViewById<TextInputEditText>(R.id.etNumber1)
+        val etNumber2 = findViewById<TextInputEditText>(R.id.etNumber2)
+        val btnCalculate = findViewById<MaterialButton>(R.id.btnCalculate)
+        val btnClear = findViewById<MaterialButton>(R.id.btnClear)
         val tvResult = findViewById<TextView>(R.id.tvResult)
 
         btnCalculate.setOnClickListener {
@@ -31,7 +31,7 @@ class MainActivity : AppCompatActivity() {
             val num2Str = etNumber2.text.toString()
 
             if (num1Str.isEmpty() || num2Str.isEmpty()) {
-                tvResult.text = "Por favor, ingresa ambos números"
+                tvResult.text = getString(R.string.error_empty_fields)
                 return@setOnClickListener
             }
 
@@ -39,7 +39,7 @@ class MainActivity : AppCompatActivity() {
             val n2 = num2Str.toDoubleOrNull()
 
             if (n1 == null || n2 == null) {
-                tvResult.text = "Entrada no válida"
+                tvResult.text = getString(R.string.error_invalid_input)
                 return@setOnClickListener
             }
 
@@ -50,7 +50,7 @@ class MainActivity : AppCompatActivity() {
             val divStr = if (n2 != 0.0) {
                 (n1 / n2).toString()
             } else {
-                "Error: División por cero"
+                getString(R.string.error_division_zero)
             }
 
             val residuoStr = if (n2 != 0.0) {
@@ -59,21 +59,21 @@ class MainActivity : AppCompatActivity() {
                 "N/A"
             }
 
-            val resultado = """
-                Suma: $suma
-                Resta: $resta
-                Multiplicación: $mult
-                División: $divStr
-                Residuo: $residuoStr
-            """.trimIndent()
+            val resultado = StringBuilder().apply {
+                append(getString(R.string.label_sum, suma.toString())).append("\n")
+                append(getString(R.string.label_sub, resta.toString())).append("\n")
+                append(getString(R.string.label_mult, mult.toString())).append("\n")
+                append(getString(R.string.label_div, divStr)).append("\n")
+                append(getString(R.string.label_mod, residuoStr))
+            }.toString()
 
             tvResult.text = resultado
         }
 
         btnClear.setOnClickListener {
-            etNumber1.text.clear()
-            etNumber2.text.clear()
-            tvResult.text = "Resultado aparecerá aquí"
+            etNumber1.text?.clear()
+            etNumber2.text?.clear()
+            tvResult.text = getString(R.string.hint_result)
         }
     }
 }

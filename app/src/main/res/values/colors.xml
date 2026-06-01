@@ -1,5 +1,37 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Light Theme Colors (Warm Reds) -->
+    <color name="primary_red">#B3261E</color>
+    <color name="on_primary_red">#FFFFFF</color>
+    <color name="primary_container_red">#F9DEDC</color>
+    <color name="on_primary_container_red">#410E0B</color>
+
+    <color name="secondary_warm">#924C38</color>
+    <color name="on_secondary_warm">#FFFFFF</color>
+    <color name="secondary_container_warm">#FFDAD1</color>
+    <color name="on_secondary_container_warm">#3B0A01</color>
+
+    <color name="tertiary_warm">#77574E</color>
+    <color name="on_tertiary_warm">#FFFFFF</color>
+    <color name="tertiary_container_warm">#FFDAD2</color>
+    <color name="on_tertiary_container_warm">#2C150F</color>
+
+    <!-- Dark Theme Colors -->
+    <color name="primary_red_dark">#F2B8B5</color>
+    <color name="on_primary_red_dark">#601410</color>
+    <color name="primary_container_red_dark">#8C1D18</color>
+    <color name="on_primary_container_red_dark">#F9DEDC</color>
+
+    <color name="secondary_warm_dark">#FFB4A2</color>
+    <color name="on_secondary_warm_dark">#561E0E</color>
+    <color name="secondary_container_warm_dark">#733522</color>
+    <color name="on_secondary_container_warm_dark">#FFDAD1</color>
+
+    <color name="tertiary_warm_dark">#E7BDB2</color>
+    <color name="on_tertiary_warm_dark">#442A22</color>
+    <color name="tertiary_container_warm_dark">#5D4037</color>
+    <color name="on_tertiary_container_warm_dark">#FFDAD2</color>
+
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 </resources>
