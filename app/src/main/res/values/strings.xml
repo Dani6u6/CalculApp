@@ -3,6 +3,12 @@
     <string name="title_calculator">Calculadora Básica</string>
     <string name="label_num1">Primer Número</string>
     <string name="label_num2">Segundo Número</string>
+    <string name="btn_plus">+</string>
+    <string name="btn_minus">−</string>
+    <string name="btn_multiply">×</string>
+    <string name="btn_divide">÷</string>
+    <string name="btn_modulo">%</string>
+    <string name="btn_equal">=</string>
     <string name="btn_calculate">Calcular</string>
     <string name="btn_clear">Limpiar</string>
     <string name="hint_result">El resultado aparecerá aquí</string>
